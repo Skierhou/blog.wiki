@@ -4,6 +4,12 @@
 第三方SDK提供方：易玩（上海）网络科技有限公司
 隐私政策链接： https://developer.taptap.com/docs/sdk/start/agreement/
 
+第三方SDK名称：TapTapADN
+应用场景：广告投放合作
+可能收集的个人信息的类型：设备型号、操作系统版本、IP地址、地理位置
+第三方SDK提供方：易玩（上海）网络科技有限公司
+隐私政策链接：https://www.taptap.cn/doc/privacy-policy/
+
 第三方 SDK 名称：Unity 3D
 应用场景： 框架
 可能收集的个人信息的类型：读取设备信息（设备型号、系统名称、系统版本、MAC 地址、IMEI、Android ID）、访问相机、应用安装列表、任务列表、网络状态信息、设备传感器列表
